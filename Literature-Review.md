@@ -27,14 +27,14 @@ In such applications, which enable the communication of more than one person, us
 Although sharing files is an important feature, it also brings some problems. For example, the size of the files to be shared should not be large enough to pose a danger to the database. Also, the way different file types are stored in the database can cause problems. Such data must either be kept in the database in a small size or be deleted from the database after a certain period of time. This period can be determined by adding features such as validity period or usage limit to the file. File sharing is also a major threat to security. It should also be checked whether the files uploaded to the application are reliable or not.
 ### 2.6 Security Concerns
 We are aware of the fact that we are responsible for ensuring the security of the application we have developed, from the moment the user starts using the application until she leaves it. Therefore, developing a safe application for users by not skipping this step in the development process is among our goals. Major security issues we will encounter: 
-#### 1. Picking Up Shady Code Snippets: Copying & pasting code is a common practice among developers (beginners). While doing this may save the day, it can also make code vulnerable.
-#### 2. Insecure User Authentication: If users can set any password they want in the application, they're at risk. It's because hackers try different combinations of characters to brute force user passwords and gain access. And this works best on common and easy passwords.
-#### 3. Insecure Design: Consists of poor or absent control design, such as generating error messages that contain sensitive data.
-#### 4. Broken Access Control: Broken access control vulnerabilities exist when a user can in fact access some resource or perform some action that they are not supposed to be able to access.
-#### 5. Injection: Attackers inject malicious code into SQL queries or commands.
-#### 6. Encryption: storing and sending data without encryption, it's a big security issue. Anyone can access this data and use the same for unfair means.
-#### 7. Distributed denial of service attack: DDoS attack is a malicious attempt to disrupt the normal traffic of a targeted server, service or network by overwhelming the target or its surrounding infrastructure with a flood of Internet traffic.
-#### 8. Security Misconfiguration: A security misconfiguration arises when essential security settings are either not implemented or implemented with errors.
+>  1. Picking Up Shady Code Snippets: Copying & pasting code is a common practice among developers (beginners). While doing this may save the day, it can also make code vulnerable.
+>  2. Insecure User Authentication: If users can set any password they want in the application, they're at risk. It's because hackers try different combinations of characters to brute force user passwords and gain access. And this works best on common and easy passwords.
+>  3. Insecure Design: Consists of poor or absent control design, such as generating error messages that contain sensitive data.
+>  4. Broken Access Control: Broken access control vulnerabilities exist when a user can in fact access some resource or perform some action that they are not supposed to be able to access.
+>  5. Injection: Attackers inject malicious code into SQL queries or commands.
+>  6. Encryption: storing and sending data without encryption, it's a big security issue. Anyone can access this data and use the same for unfair means.
+>  7. Distributed denial of service attack: DDoS attack is a malicious attempt to disrupt the normal traffic of a targeted server, service or network by overwhelming the target or its surrounding infrastructure with a flood of Internet traffic.
+>  8. Security Misconfiguration: A security misconfiguration arises when essential security settings are either not implemented or implemented with errors.
 
 ***
 
