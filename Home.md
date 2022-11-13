@@ -2,11 +2,11 @@ VAFEE Communication and Information System
 
 ## ADVISOR
 
-Dr. Gül Tokdemir.
+**Dr. Gül Tokdemir.**
 
 ***
 
-## Team Members
+## TEAM MEMBERS
 
 * [Volkan Peker](https://github.com/XenonsCM) 201811051
 * [Ali Karatepe](https://github.com/beginnerjo) 201811040
@@ -16,6 +16,6 @@ Dr. Gül Tokdemir.
 
 ***
 
-## Contents
+## CONTENTS
 * [Project Work Plan](https://github.com/XenonsCM)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Literature-Review)
