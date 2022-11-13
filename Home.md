@@ -13,10 +13,9 @@ Dr. Gül Tokdemir.
 * [Emre Deniz Kanbur](https://github.com/edK4137) 201811038
 * [Esat Mustafa Namlı](https://github.com/estnml) 201911041
 * [Feyyaz Balcı](https://github.com/feyyazbalci) 201811010
-Content
 
 ***
 
 ## Contents
 * [Project Work Plan](https://github.com/XenonsCM)
-* [Literature Review](https://github.com/XenonsCM)
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Literature-Review)
