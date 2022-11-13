@@ -17,5 +17,5 @@ VAFEE Communication and Information System
 ***
 
 ## CONTENTS
-* [Project Work Plan](https://github.com/XenonsCM)
+* [Project Work Plan](https://docs.google.com/spreadsheets/d/15wcFZF6CW_VpTpYKueRtR6QdrfGKv15NDdiOK7VvtOA/edit?usp=sharing)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Literature-Review)
