@@ -21,4 +21,4 @@ VAFEE Communication and Information System
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Literature-Review)
 * [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Project-Web-Page)
 * [Software Design Description - (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Software-Design-Description-(SDD))
-* [SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Software-Requirement--Specification-(SRS))
+* [Software Requirements Specification - (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-VAFEE-Communication-and-Information-System/wiki/Software-Requirement--Specification-(SRS))
