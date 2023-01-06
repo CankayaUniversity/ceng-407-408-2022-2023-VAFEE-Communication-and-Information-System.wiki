@@ -10,11 +10,11 @@ In this document, the pages available in our application will be described visua
 This section of the SDD describes the overall architecture of the application. The system will be developed using a combination of .NET, Vue JavaScript, HTML, CSS, and Dart (Flutter), with a backend implemented in C# and the libraries from .NET Core such as Entity Framework Core. WebRTC will be used for the video calling functionality, and the mobile version of the app will be developed with Flutter. The system will use PostgreSQL as its database.
 The overall architecture of the system consists of three main components:
 
-A web-based user interface for accessing the video conferencing and information system from a desktop or laptop computer. This interface will be implemented using Vue JavaScript, HTML, and CSS.
+1) A web-based user interface for accessing the video conferencing and information system from a desktop or laptop computer. This interface will be implemented using Vue JavaScript, HTML, and CSS.
 
-A mobile app for accessing the system from a smart phone or tablet. This app will be developed using Flutter.
+2) A mobile app for accessing the system from a smart phone or tablet. This app will be developed using Flutter.
 
-A backend server for storing and processing data, handling authentication, and coordinating communication between the user interface and the mobile app. This server will be implemented using C# and .NET Core, and will use PostgreSQL as its database.
+3) A backend server for storing and processing data, handling authentication, and coordinating communication between the user interface and the mobile app. This server will be implemented using C# and .NET Core, and will use PostgreSQL as its database.
 
 ### 2.2 User Interface Design
 ## 3. References
