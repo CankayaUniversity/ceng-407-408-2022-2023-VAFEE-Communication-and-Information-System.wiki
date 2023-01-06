@@ -8,3 +8,5 @@ In this document, the pages available in our application will be described visua
 ## 2. System Design
 ### 2.1 Architectural Design
 This section of the SDD describes the overall architecture of the application. The system will be developed using a combination of .NET, Vue JavaScript, HTML, CSS, and Dart (Flutter), with a backend implemented in C# and the libraries from .NET Core such as Entity Framework Core. WebRTC will be used for the video calling functionality, and the mobile version of the app will be developed with Flutter. The system will use PostgreSQL as its database.
+### 2.2 User Interface Design
+## 3. References
