@@ -6,7 +6,7 @@ VAFEE CIS aims to communicate  individually or collectively  within the organiza
 In this document, the pages available in our application will be described visually, functionally and architecturally.  
 ### 1.3 Glossary
 ### 1.4 Overview
-The starting point of this project is to maximize internal communication due to the development of remote working culture and high cost-efficiency after the C ovid-19 pandemic  we have experienced  . Our project briefly describes this; video chat, voice chat, video and audio meetings, messaging, mailing, file sharing, creating groups, creating purpose-built pages in these groups and preparing a user-specific calendar. Thanks to our application that will work as a cross-platform, users will be informed instantly from their fixed and mobile devices.
+The starting point of this project is to maximize internal communication due to the development of remote working culture and high cost-efficiency after the Covid-19 pandemic  we have experienced. Our project briefly describes this; video chat, voice chat, video and audio meetings, messaging, mailing, file sharing, creating groups, creating purpose-built pages in these groups and preparing a user-specific calendar. Thanks to our application that will work as a cross-platform, users will be informed instantly from their fixed and mobile devices.
 ### 1.5 Motivation
 ## 2. System Design
 ### 2.1 Architectural Design
