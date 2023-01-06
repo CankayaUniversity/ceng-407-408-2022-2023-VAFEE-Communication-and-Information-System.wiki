@@ -17,5 +17,6 @@ The overall architecture of the system consists of three main components:
 3) A backend server for storing and processing data, handling authentication, and coordinating communication between the user interface and the mobile app. This server will be implemented using C# and .NET Core, and will use PostgreSQL as its database.
 #### 2.1.1 Activity Diagram
 #### 2.1.2 Sequence Diagrams
+#### 2.1.3 Class Diagram
 ### 2.2 User Interface Design
 ## 3. References
