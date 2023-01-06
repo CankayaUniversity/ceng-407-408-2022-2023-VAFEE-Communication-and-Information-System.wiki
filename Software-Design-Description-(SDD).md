@@ -1,8 +1,8 @@
 ## 1. Introduction
-*    Section 1 is  an introduction  to the  Software Design Document on "VAFEE CIS".
-*    Chapter 2  explains System Design as UI and Architecture Design. 
-*    Chapter 3  shows a drawing of the Requirement Matrix.
-*    Section 4 specifies the  Reference  that contains the  resources that are utilized in the document.
+*Section 1 is  an introduction  to the  Software Design Document on "VAFEE CIS".
+*Chapter 2  explains System Design as UI and Architecture Design. 
+*Chapter 3  shows a drawing of the Requirement Matrix.
+*Section 4 specifies the  Reference  that contains the  resources that are utilized in the document.
 ### 1.1 Purpose
 This document aims to shed light on the architectural design created and explain the expected/desired graphics of each interface. This system, which we call VAFEE Communication and Information System, is intended to provide visual, voice and written communication within the institution or between communities. This document is designed to be a reference for teammates developing the project and for reference to the Supervisor who is following the project.
 ### 1.2 Scope Of The Project
