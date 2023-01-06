@@ -1,5 +1,5 @@
 ## 1. Introduction
-* Section 1 is an introduction to the Software Design Document on "VAFEE CIS" and explains the purpose of the project.
+* Section 1 is an introduction to the Software Design Document on "VAFEE CIS" and explains the purpose of this document.
 * Section 2  explains System Design as UI and Architecture Design. 
 * Section 3 specifies the  Reference that contains the  resources that are utilized in the document.
 ### 1.1 Purpose
