@@ -5,3 +5,6 @@ This document aims to shed light on the architectural design created and explain
 VAFEE CIS aims to communicate  individually or collectively  within the organization or within communities. It is intended to maximize this communication by reinforcing it with the features that will be mentioned later in the document.
 In this document, the pages available in our application will be described visually, functionally and architecturally.  
 ### 1.3 Glossary
+## 2. System Design
+### 2.1 Architectural Design
+This section of the SDD describes the overall architecture of the application. The system will be developed using a combination of .NET, Vue JavaScript, HTML, CSS, and Dart (Flutter), with a backend implemented in C# and the libraries from .NET Core such as Entity Framework Core. WebRTC will be used for the video calling functionality, and the mobile version of the app will be developed with Flutter. The system will use PostgreSQL as its database.
