@@ -1,8 +1,8 @@
 ## 1. Introduction
-*Section 1 is  an introduction  to the  Software Design Document on "VAFEE CIS".
-*Chapter 2  explains System Design as UI and Architecture Design. 
-*Chapter 3  shows a drawing of the Requirement Matrix.
-*Section 4 specifies the  Reference  that contains the  resources that are utilized in the document.
+* [Section 1 is  an introduction  to the  Software Design Document on "VAFEE CIS".]
+* Chapter 2  explains System Design as UI and Architecture Design. 
+* Chapter 3  shows a drawing of the Requirement Matrix.
+* Section 4 specifies the  Reference  that contains the  resources that are utilized in the document.
 ## References
 * [Lucidchart Use Case](https://www.lucidchart.com/pages/uml-use-case-diagram).
 * [Lucidchart Data Flow Diagram](https://www.lucidchart.com/pages/data-flow-diagram).
