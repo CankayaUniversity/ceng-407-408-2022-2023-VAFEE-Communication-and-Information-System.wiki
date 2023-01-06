@@ -5,16 +5,19 @@ This document aims to shed light on the architectural design created and explain
 VAFEE CIS aims to communicate  individually or collectively  within the organization or within communities. It is intended to maximize this communication by reinforcing it with the features that will be mentioned later in the document.
 In this document, the pages available in our application will be described visually, functionally and architecturally.  
 ### 1.3 Glossary
+
 ## 2. System Design
 ### 2.1 Architectural Design
-This section of the SDD describes the overall architecture of the application. The system will be developed using a combination of .NET, Vue JavaScript, HTML, CSS, and Dart (Flutter), with a backend implemented in C# and the libraries from .NET Core such as Entity Framework Core. WebRTC will be used for the video calling functionality, and the mobile version of the app will be developed with Flutter. The system will use PostgreSQL as its database.
-The overall architecture of the system consists of three main components:
+
+This section of the SDD describes the overall architecture of the application. The system will be developed using a combination of .NET, Vue JavaScript, HTML, CSS, and Dart (Flutter), with a backend implemented in C# and the libraries from .NET Core such as Entity Framework Core. WebRTC will be used for the video calling functionality, and the mobile version of the app will be developed with Flutter. The system will use PostgreSQL as its database. The overall architecture of the system consists of three main components:
 
 1) A web-based user interface for accessing the video conferencing and information system from a desktop or laptop computer. This interface will be implemented using Vue JavaScript, HTML, and CSS.
 
 2) A mobile app for accessing the system from a smart phone or tablet. This app will be developed using Flutter.
 
 3) A backend server for storing and processing data, handling authentication, and coordinating communication between the user interface and the mobile app. This server will be implemented using C# and .NET Core, and will use PostgreSQL as its database.
+
+
 #### 2.1.1 Activity Diagram
 #### 2.1.2 Sequence Diagrams
 #### 2.1.3 Class Diagram
