@@ -194,9 +194,24 @@ between the two users.
 ![image](https://user-images.githubusercontent.com/88800563/209084913-f2c0e8f6-1f3c-474d-85d7-6a66b3cb57ac.png)
 ## 3.3 Performance Requirements
 #### Search feature
-The search feature should give easy and fast results, and the user should be able to reach the place they want to go quickly.
+The search feature give easy and fast results, and the user should be able to reach the place they want to go quickly. 
 #### Calling and Messaging 
-* VAFEE should provide clear quality video calling and image.
+* VAFEE network requirements for good quality at video and voice calling:
+ For 1:1 video calling:
+o	600kbps (up/down) for high quality video
+o	1.2 Mbps (up/down) for 720p HD video
+o	Receiving 1080p HD video requires 1.8 Mbps (up/down)
+o	Sending 1080p HD video requires 1.8 Mbps (up/down)
+For group video calling:
+o	800kbps/1.0Mbps (up/down) for high quality video
+o	For gallery view and/or 720p HD video: 1.5Mbps/1.5Mbps (up/down)
+o	Receiving 1080p HD video requires 2.5mbps (up/down)
+o	Sending 1080p HD video requires 3.0 Mbps (up/down)
+For screen sharing only (no video thumbnail): 50-75kbps
+For screen sharing with video thumbnail: 50-150kbps
+For audio VoiP: 60-80kbps
+For VAFEE Phone: 60-100kbps
+
 #### Response Time
 * VAFEE should provide quick calling feature.
 * Response time should be less than expected.
