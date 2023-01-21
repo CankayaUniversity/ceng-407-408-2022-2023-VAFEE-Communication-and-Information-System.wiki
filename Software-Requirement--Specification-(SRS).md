@@ -197,28 +197,55 @@ between the two users.
 The search feature give easy and fast results, and the user should be able to reach the place they want to go quickly. 
 #### Calling and Messaging 
 * VAFEE network requirements for good quality at video and voice calling:
+
  For 1:1 video calling:
+
 o	600kbps (up/down) for high quality video
+
 o	1.2 Mbps (up/down) for 720p HD video
+
 o	Receiving 1080p HD video requires 1.8 Mbps (up/down)
+
 o	Sending 1080p HD video requires 1.8 Mbps (up/down)
+
 For group video calling:
+
 o	800kbps/1.0Mbps (up/down) for high quality video
+
 o	For gallery view and/or 720p HD video: 1.5Mbps/1.5Mbps (up/down)
+
 o	Receiving 1080p HD video requires 2.5mbps (up/down)
+
 o	Sending 1080p HD video requires 3.0 Mbps (up/down)
+
 For screen sharing only (no video thumbnail): 50-75kbps
+
 For screen sharing with video thumbnail: 50-150kbps
+
 For audio VoiP: 60-80kbps
+
 For VAFEE Phone: 60-100kbps
 
 #### Response Time
-* VAFEE should provide quick calling feature.
-* Response time should be less than expected.
+* VAFEE network requirements for good response time at video and calling:
+
+Latency (one way)<50ms
+
+Latency (RTT or Round-trip Time) < 100ms
+ 
+Burst packet loss<10% during any 200ms interval
+ 
+Packet loss<1% during any 15s interval
+ 
+Packet inter-arrival Jitter<30ms during any 15s interval
+ 
+Packet reorder<0.05% out-of-order packets 
+
 #### System dependability
-* System should have fault tolerance.
-* If the system loses internet connection or receives an incorrect input, the user should be notified with an error message.
+* The system has fault tolerance.
+* If the host loses connection due to power or internet service outage, VAFEE will appoint a pre-selected co-leader as the host if there is a pre-selected co-leader, otherwise a random attendee will be appointed.
 * Error handling.
+
 #### Hardware Interface
 1. Ram: Requires 2gb or more.
 2. Graphic hardware: Windows OS: Graphics hardware acceleration requires DirectX 9 or later, with 
@@ -233,30 +260,25 @@ a four-core processor or better is recommended.
 * VAFEE application Web side designing by .NET Core framework and PostgreSQL.
 * VAFEE can be use with Android, iOS and windows machines.
 ### 3.4.2. Performance
-* Page navigation should be fluid.
-* The loading screen should come up when connecting.
-* Audio and video should be transfer synchronously.
-* When one side is disconnected while in a call, the video and audio on the other side should be put on hold.
+* Page navigation is fluid.
+* The loading screen come up when connecting.
+* Audio and video transfer is synchronously.
+* When one side is disconnected while in a call, the video and audio on the other side put on hold.
+
 ### 3.4.3 Usability
-* In VAFEE, the usual icons that are accepted by everyone should be used.
-* In order for the features in the application to be easily found and used, a design pattern similar to 
-that of other WebRTC applications should be used.
-### 3.4.4 Stability
-* This step will be edited while the app is in development.
+* In VAFEE, the usual symbols are used, which are accepted by everyone.
+* In order for the features in the application to be easily found and used, a design pattern similar to that of other WebRTC applications are used.
 ## 3.5 Safety requirements
 ### 3.5.1 User Login Account Security
-Each user must have their own unique username and password. Passwords should be accepted according to strong policies. Username and password should be saved in an encrypted form. The database where passwords and usernames are stored should be protected against attacks.
+Each user must have their own unique username and password. Passwords are accepted according to strong policies. Usernames and passwords are saved in an encrypted form. The database where passwords and usernames are stored protected against attacks.
 ### 3.5.2 Communication Security
-VAFEE should protect people's messages, voice, and video calls from third party.
+VAFEE protect people's messages, voice, and video calls from third party.
 
-VAFEE should protect the IP addresses of the people on the call and protect the information that they do 
-not want to be shared against other sides of connection and third parties.
+VAFEE protect the IP addresses of the people on the call and protect the information that they do not want to be shared against other sides of connection and third parties.
 
-VAFEE should warn people to pay attention to their health in case of long-term use of the application.
-
+VAFEE warn people to pay attention to their health in case of long-term use of the application.
 ### 3.5.3 Admin Login Account Security
-Normal user accounts should be denied access to the admin panel.
-
+Normal user accounts are denied access to the admin panel.
 ## References
 * [Lucidchart Use Case](https://www.lucidchart.com/pages/uml-use-case-diagram).
 * [Lucidchart Data Flow Diagram](https://www.lucidchart.com/pages/data-flow-diagram).
